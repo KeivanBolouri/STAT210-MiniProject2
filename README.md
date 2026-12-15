@@ -16,7 +16,7 @@ Place the CSV and scripts in one directory. With the R packages `MASS`, `sandwic
 
 Pages 1–5 contain the main analysis. Pages 6–23 contain references, statistical output, figures, sensitivity analyses, hypothesis tests, and R code.
 
-![Project 2, page 1](report/page-01.png)
+![Project 2, page 1](report/cover-centered.png)
 
 ![Project 2, page 2](report/page-02.png)
 
